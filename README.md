@@ -59,3 +59,8 @@ The dashboard and visualizations help in identifying sex-based or mutation-based
 
 ## 📌 Conclusion
 Survival analysis using Kaplan–Meier curves provides insights into patient longevity patterns. The dashboard offers a flexible way to visualize survival outcomes filtered by clinical variables like sex and mutation code.
+## Portfolio Editions
+
+**Public Portfolio Edition:** This repository contains selected source code, the analysis notebook, and documentation for public review.
+
+**Private Development Edition:** A separate private copy is retained by the author and contains additional original development materials. It is not publicly accessible.
